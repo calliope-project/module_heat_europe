@@ -18,6 +18,7 @@ def plot_map(shapes, demand):
 
 def main(
     path_demand,
+    path_cop,
     path_population,
     path_countries,
     path_output_data,
@@ -26,10 +27,15 @@ def main(
 ):
     """Main function."""
     demand = pd.read_csv(path_demand, index_col=0, parse_dates=True)
+    cop = pd.read_csv(path_cop, index_col=0, parse_dates=True)
     countries = gpd.read_file(path_countries)
     countries = countries.set_index(countries.columns[0])
     population = rxr.open_rasterio(path_population)
     population = population.sel(band=1)
+
+    if snakemake.config["convert_to_el_demand"]:
+        logger.info("Convert heat demand to electricity demand")
+        demand = demand.div(cop)
 
     # match load data with countries
     regions = demand.columns
@@ -72,6 +78,7 @@ if __name__ == "__main__":
     logger = logging.getLogger(__name__)
     main(
         snakemake.input.demand,
+        snakemake.input.cop,
         snakemake.input.population,
         snakemake.input.countries,
         snakemake.output.output_data,

@@ -47,3 +47,5 @@ parameters:
       ashp: 0.9
       gshp: 0.1
     correction-factor: 0.85  # [@Ruhnau:2019]
+
+convert_to_el_demand: True  # If True, heat demand is converted to electricity demand using the heat pump COP.

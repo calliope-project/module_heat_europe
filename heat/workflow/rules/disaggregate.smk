@@ -3,6 +3,7 @@ rule demand_heat_raster:
         "Disaggregate annual demand to raster."
     input:
         demand="results/national/timeseries/heat_demand.csv",
+        cop="results/national/timeseries/heat_pump_cop.csv",
         countries="resources/user/national.geojson",
         population="resources/user/population_clean.tif",
     output:
