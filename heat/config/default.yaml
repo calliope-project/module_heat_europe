@@ -2,11 +2,11 @@
 use_default_user_resources: True
 
 temporal-scope:
-  first-year: 2017
-  final-year: 2017
+  first-year: 2018
+  final-year: 2018
 temporal_scope:
-  start: "2017-01-01"
-  end: "2017-12-31"
+  start: "2018-01-01"
+  end: "2018-12-31"
 parameters:
   heat:
     tech-efficiencies:
