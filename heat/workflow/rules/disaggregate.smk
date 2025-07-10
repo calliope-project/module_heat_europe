@@ -25,7 +25,7 @@ rule demand_heat_polygon:
         demand_profiles="results/raster/demand_countries_profiles.parquet",
         shapes="resources/user/shapes_{name_shapes}.parquet",
     output:
-        output_data="results/{name_shapes}/demand_heat_profiles.parquet",
+        output_data="results/{name_shapes}/demand_heat_profiles_MW.parquet",
         output_plot="results/{name_shapes}/demand_heat_profiles.png",
         output_map="results/{name_shapes}/demand_heat_map.png",
     log:
