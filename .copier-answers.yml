@@ -1,0 +1,14 @@
+# Changes here will be overwritten by Copier
+# DO NOT MANUALLY MODIFY THIS FILE
+_commit: latest
+_src_path: https://github.com/calliope-project/data-module-template.git
+author_email: j.a.c.launer@tudelft.nl
+author_family_name: Launer
+author_given_name: Jann
+github_org: calliope-project
+license: Apache-2.0
+module_description: This module prepares time series of heat demand and heatpump COP
+    for Europe
+module_long_name: Heat demand and heat pump coefficent of performance (COP) timeseries
+    for Europe
+module_short_name: module_heat_europe
